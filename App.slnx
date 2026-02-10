@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+
+    <Platform Name="x64" />
+
+  </Configurations>
+  <Project Path="App.csproj">
+
+    <Platform Solution="*|x64" Project="x64" />
+
+    <Deploy />
+  </Project>
+</Solution>

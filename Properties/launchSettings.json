@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "App (Package)": {
+      "commandName": "Project"
+    },
+    "App (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
